@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find A Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo">Find A Cafe</h1>
+        
+        <div class="search-container">
+            <input 
+                type="text" 
+                class="search-input" 
+                id="searchInput" 
+                placeholder="Search for a café..."
+                aria-label="Search cafés"
+            >
+        </div>
+    </header>
+
+    <div class="filters-container">
+        <div class="filters" id="filters">
+            <button class="filter-pill" data-category="affordable">Affordable</button>
+            <button class="filter-pill" data-category="wifi">With Wi-Fi</button>
+            <button class="filter-pill" data-category="socket">With Socket</button>
+            <button class="filter-pill" data-category="pastries">With Pastries</button>
+            <button class="filter-pill" data-category="meals">With Meals</button>
+            <button class="filter-pill" data-category="quiet">Quiet Ambience</button>
+            <button class="filter-pill" data-category="aesthetic">Aesthetic Interior</button>
+            <button class="filter-pill" data-category="petfriendly">Pet Friendly</button>
+            <button class="filter-pill" data-category="24hrs">24 Hours</button>
+            <button class="filter-pill" data-category="airconditioned">Air Conditioned</button>
+        </div>
+    </div>
+
+    <div class="cards-container">
+        <div class="cards-grid" id="cardsGrid"></div>
+        <div class="no-results" id="noResults" style="display: none;">
+            No cafés found matching your criteria.
+        </div>
+    </div>
+
+    <div class="detail-overlay" id="detailOverlay">
+        <div class="detail-view">
+            <div class="detail-header">
+                <button class="back-btn" id="backBtn">
+                    <i class="fas fa-arrow-left"></i> Back to Results
+                </button>
+            </div>
+            <div class="detail-content" id="detailContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
